@@ -1,0 +1,25 @@
+..................F..........................................F....F....F [100%]
+=================================== FAILURES ===================================
+E   assert 2 == 1
+/content/stlab03_work/test_functions.py:87: assert 2 == 1
+E   assert True is False
+/content/stlab03_work/test_parking.py:77: assert True is False
+E   assert 2 == 1
+     +  where 2 = <parking_app.ParkingLot object at 0x7d7e619c7c50>.occupied
+     +    where <parking_app.ParkingLot object at 0x7d7e619c7c50> = <test_parking.TestReq09AlreadyInside object at 0x7d7e61a15450>.lot
+/content/stlab03_work/test_parking.py:124: assert 2 == 1
+E   assert 5000 == 55000
+     +  where 5000 = <parking_app.ParkingLot object at 0x7d7e618b07d0>.revenue
+     +    where <parking_app.ParkingLot object at 0x7d7e618b07d0> = <test_parking.TestReq12LostTicket object at 0x7d7e61a15a90>.lot
+/content/stlab03_work/test_parking.py:196: assert 5000 == 55000
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Coverage JSON written to file reports/v1/coverage.json
+- Generated html report: file:///content/stlab03_work/reports/v1/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_functions.py::TestReq02ParkedHours::test_edge_minute_hour_boundaries[60-1]
+FAILED test_parking.py::TestReq06CanEnter::test_edge_debt_around_100000[100000-False]
+FAILED test_parking.py::TestReq09AlreadyInside::test_negative_duplicate_check_in_raises_and_keeps_occupied
+FAILED test_parking.py::TestReq12LostTicket::test_positive_lost_ticket_adds_surcharge_to_fee_and_revenue
+4 failed, 68 passed in 0.44s
